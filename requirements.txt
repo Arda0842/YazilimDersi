@@ -1,0 +1,6 @@
+# TaskFlow v1.0 — Bağımlılıklar
+# Standart kütüphane yeterli; harici paket yok.
+# Geliştirme araçları (zorunlu):
+black==24.3.0
+flake8==7.0.0
+isort==5.13.2
